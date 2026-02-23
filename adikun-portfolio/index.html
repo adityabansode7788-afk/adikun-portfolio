@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Adikun Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            font-family:'Poppins',sans-serif;
+            background:#0f0f1a;
+            color:white;
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            padding:20px 10%;
+            background:#111;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:25px;
+            font-weight:500;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#ff4757;
+        }
+
+        .hero{
+            text-align:center;
+            padding:100px 20px;
+            background:linear-gradient(135deg,#1e1e2f,#2c2c54);
+        }
+
+        .hero h1{
+            font-size:48px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            max-width:700px;
+            margin:auto;
+            opacity:0.8;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:25px;
+            padding:12px 28px;
+            background:#ff4757;
+            color:white;
+            border-radius:30px;
+            text-decoration:none;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            transform:scale(1.05);
+            background:#ff6b81;
+        }
+
+        section{
+            padding:80px 10%;
+        }
+
+        .section-title{
+            text-align:center;
+            font-size:30px;
+            margin-bottom:50px;
+        }
+
+        .cards{
+            display:flex;
+            flex-wrap:wrap;
+            gap:30px;
+            justify-content:center;
+        }
+
+        .card{
+            position:relative;
+            width:280px;
+            border-radius:15px;
+            overflow:hidden;
+            background:#1e1e2f;
+            box-shadow:0 10px 25px rgba(0,0,0,0.6);
+            transition:0.4s;
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+            display:block;
+        }
+
+        .card::after{
+            content:"▶";
+            position:absolute;
+            top:75px;
+            left:50%;
+            transform:translateX(-50%);
+            font-size:35px;
+            color:white;
+            background:rgba(0,0,0,0.6);
+            padding:10px 16px;
+            border-radius:50%;
+        }
+
+        .card:hover{
+            transform:scale(1.06);
+        }
+
+        .card-content{
+            padding:18px;
+            text-align:center;
+        }
+
+        .card-content h3{
+            margin-bottom:10px;
+        }
+
+        .card-content a{
+            color:#1e90ff;
+            text-decoration:none;
+            font-weight:500;
+        }
+
+        footer{
+            text-align:center;
+            padding:25px;
+            background:#000;
+            margin-top:60px;
+            font-size:14px;
+            opacity:0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div><strong>ADIKUN</strong></div>
+    <div>
+        <a href="#complex">Complex Edit</a>
+        <a href="#simple">Simple Edits</a>
+        <a href="#story">Story Telling</a>
+        <a href="https://www.instagram.com/adikun_ae/" target="_blank">Instagram Home</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>ADIKUN'S PORTFOLIO</h1>
+    <p>
+        Creative and detail-oriented Video Editor and Graphic Designer with 4+ years of experience.
+        Specialized in Adobe After Effects and Premiere Pro, delivering high-engagement content.
+    </p>
+
+    <a href="https://www.instagram.com/adikun_ae/" target="_blank" class="btn">
+        Visit My Instagram
+    </a>
+</div>
+
+<!-- COMPLEX EDIT -->
+<section id="complex">
+    <h2 class="section-title">Complex Edit (₹1200 – ₹1800)</h2>
+    <div class="cards">
+
+        <div class="card">
+            <a href="https://www.instagram.com/p/DMAv0CTPZjl/" target="_blank">
+                <img src="images/complex1.jpg">
+            </a>
+            <div class="card-content">
+                <h3>₹1800</h3>
+                <a href="https://www.instagram.com/p/DMAv0CTPZjl/" target="_blank">View Project</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://www.instagram.com/p/DIoCqSOvQG8/" target="_blank">
+                <img src="images/complex2.jpg">
+            </a>
+            <div class="card-content">
+                <h3>₹1600</h3>
+                <a href="https://www.instagram.com/p/DIoCqSOvQG8/" target="_blank">View Project</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://www.instagram.com/p/DKpIGcGvzSg/" target="_blank">
+                <img src="images/complex3.jpg">
+            </a>
+            <div class="card-content">
+                <h3>₹1200</h3>
+                <a href="https://www.instagram.com/p/DKpIGcGvzSg/" target="_blank">View Project</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SIMPLE EDIT -->
+<section id="simple">
+    <h2 class="section-title">Simple Edits (₹300)</h2>
+    <div class="cards">
+        <div class="card">
+            <a href="https://www.instagram.com/p/C9r_U6mvpBY/" target="_blank">
+                <img src="images/simple1.jpg">
+            </a>
+            <div class="card-content">
+                <h3>₹300</h3>
+                <a href="https://www.instagram.com/p/C9r_U6mvpBY/" target="_blank">View Project</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STORY TELLING -->
+<section id="story">
+    <h2 class="section-title">Story Telling (₹900)</h2>
+    <div class="cards">
+
+        <div class="card">
+            <a href="https://www.instagram.com/p/DL4YBP7vKzw/" target="_blank">
+                <img src="images/story1.jpg">
+            </a>
+            <div class="card-content">
+                <h3>₹900</h3>
+                <a href="https://www.instagram.com/p/DL4YBP7vKzw/" target="_blank">View</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://www.instagram.com/p/DIjvV1zTIF-/" target="_blank">
+                <img src="images/story2.jpg">
+            </a>
+            <div class="card-content">
+                <h3>₹900</h3>
+                <a href="https://www.instagram.com/p/DIjvV1zTIF-/" target="_blank">View</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://www.instagram.com/p/DIWruk2IDqo/" target="_blank">
+                <img src="images/story3.jpg">
+            </a>
+            <div class="card-content">
+                <h3>₹900</h3>
+                <a href="https://www.instagram.com/p/DIWruk2IDqo/" target="_blank">View</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://www.instagram.com/p/DJEjEoGo7eg/" target="_blank">
+                <img src="images/story4.jpg">
+            </a>
+            <div class="card-content">
+                <h3>₹900</h3>
+                <a href="https://www.instagram.com/p/DJEjEoGo7eg/" target="_blank">View</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <a href="https://www.instagram.com/p/DU5SLnSCGp5/" target="_blank">
+                <img src="images/story5.jpg">
+            </a>
+            <div class="card-content">
+                <h3>₹900</h3>
+                <a href="https://www.instagram.com/p/DU5SLnSCGp5/" target="_blank">View</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Adikun | Video Editor & Graphic Designer
+</footer>
+
+</body>
+</html>
